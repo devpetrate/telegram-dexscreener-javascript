@@ -1,0 +1,32 @@
+{
+  "name": "dex-boost-bot-js",
+  "version": "1.0.0",
+  "description": "DexScreener Boost Monitor Bot for Telegram with Trading Capabilities",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "telegram",
+    "dexscreener",
+    "crypto",
+    "solana",
+    "trading",
+    "boost",
+    "monitor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "grammy": "^1.32.0",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "chalk": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
